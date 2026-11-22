@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Support and privacy information for Calm Labor: Contraction Timer.">
+  <title>Calm Labor Support</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --background: #fff8f2;
+      --surface: #fffdfb;
+      --ink: #2b2230;
+      --muted: #594d56;
+      --accent: #8b3f2a;
+      --border: #e9d6c9;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font: 1rem/1.65 system-ui, sans-serif;
+    }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .wrap { width: min(100% - 2rem, 44rem); margin-inline: auto; }
+    .masthead, .languages { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
+    .masthead {
+      justify-content: space-between;
+      padding-block: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { color: var(--ink); font-weight: 700; text-decoration: none; }
+    .masthead a, .languages a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+    main { padding-block: clamp(1.5rem, 5vw, 3rem) 3rem; }
+    .panel {
+      padding: clamp(1rem, 4vw, 2.25rem);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+    }
+    .panel + .panel { margin-top: 1.25rem; }
+    .languages { margin-bottom: 1rem; }
+    h1, h2, h3 { margin: 0; line-height: 1.2; }
+    h1, .policy-title { font-size: clamp(1.75rem, 5vw, 2.5rem); letter-spacing: -.025em; }
+    h2, h3 { font-size: 1.15rem; }
+    .topic { margin-top: 1.6rem; }
+    p { margin: .5rem 0 0; }
+    .lede { margin-top: .75rem; font-size: 1.125rem; }
+    .date { color: var(--muted); margin-top: .5rem; }
+    .contact { overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <header class="masthead wrap">
+    <a class="brand" href="index.html">Calm Labor</a>
+    <a href="privacy.html">Privacy policy</a>
+  </header>
+  <main class="wrap">
+    <section class="panel" aria-labelledby="app-name">
+      <h1 id="app-name">Calm Labor: Contraction Timer</h1>
+      <p class="lede">Time contractions with one tap and see their duration and frequency.</p>
+      <div class="topic">
+        <h2>Support</h2>
+        <p>Email <a class="contact" href="mailto:guillaume.coulbaux@gmail.com">guillaume.coulbaux@gmail.com</a> for help with the app.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
