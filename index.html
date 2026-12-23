@@ -3,71 +3,176 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Support and privacy information for Calm Labor: Contraction Timer.">
-  <title>Calm Labor Support</title>
+  <meta name="theme-color" content="#fff8f3">
+  <title>Free Contraction Timer &amp; 5-1-1 Tracker | Calm Labor</title>
+  <meta name="description" content="Time contractions for free with Calm Labor. Unlimited online contraction timer, start-to-start intervals, last-hour stats and 5-1-1 guidance. No ads or account.">
+  <link rel="canonical" href="https://calmlaborapp.com/">
   <link rel="icon" type="image/png" href="app_icon.png">
   <link rel="apple-touch-icon" href="app_icon.png">
-  <style>
-    :root {
-      color-scheme: light;
-      --background: #fff8f2;
-      --surface: #fffdfb;
-      --ink: #2b2230;
-      --muted: #594d56;
-      --accent: #8b3f2a;
-      --border: #e9d6c9;
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: var(--background);
-      color: var(--ink);
-      font: 1rem/1.65 system-ui, sans-serif;
-    }
-    a { color: var(--accent); text-underline-offset: .2em; }
-    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-    .wrap { width: min(100% - 2rem, 44rem); margin-inline: auto; }
-    .masthead, .languages { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
-    .masthead {
-      justify-content: space-between;
-      padding-block: 1rem;
-      border-bottom: 1px solid var(--border);
-    }
-    .brand { color: var(--ink); font-weight: 700; text-decoration: none; }
-    .masthead a, .languages a { display: inline-flex; align-items: center; min-height: 2.75rem; }
-    main { padding-block: clamp(1.5rem, 5vw, 3rem) 3rem; }
-    .panel {
-      padding: clamp(1rem, 4vw, 2.25rem);
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 1rem;
-    }
-    .panel + .panel { margin-top: 1.25rem; }
-    .languages { margin-bottom: 1rem; }
-    h1, h2, h3 { margin: 0; line-height: 1.2; }
-    h1, .policy-title { font-size: clamp(1.75rem, 5vw, 2.5rem); letter-spacing: -.025em; }
-    h2, h3 { font-size: 1.15rem; }
-    .topic { margin-top: 1.6rem; }
-    p { margin: .5rem 0 0; }
-    .lede { margin-top: .75rem; font-size: 1.125rem; }
-    .date { color: var(--muted); margin-top: .5rem; }
-    .contact { overflow-wrap: anywhere; }
-  </style>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Calm Labor">
+  <meta property="og:title" content="Free Contraction Timer &amp; 5-1-1 Tracker | Calm Labor">
+  <meta property="og:description" content="Time contractions for free with Calm Labor. Unlimited online contraction timer, start-to-start intervals, last-hour stats and 5-1-1 guidance. No ads or account.">
+  <meta property="og:url" content="https://calmlaborapp.com/">
+  <meta property="og:image" content="https://calmlaborapp.com/app_icon.png">
+  <meta property="og:image:alt" content="Calm Labor coral app icon">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="assets/site.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://calmlaborapp.com/#software",
+  "name": "Calm Labor: Contraction Timer",
+  "url": "https://calmlaborapp.com/",
+  "image": "https://calmlaborapp.com/app_icon.png",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "iOS, Android, Web",
+  "description": "Free unlimited contraction timing and 5-1-1 pattern guidance, without ads or accounts. Optional one-time Calm Labor Pro unlock.",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "url": "https://calmlaborapp.com/"
+  },
+  "downloadUrl": [
+    "https://apps.apple.com/app/id6840034505",
+    "https://play.google.com/store/apps/details?id=com.gouciapp.calmlabor"
+  ],
+  "sameAs": [
+    "https://apps.apple.com/app/id6840034505",
+    "https://play.google.com/store/apps/details?id=com.gouciapp.calmlabor"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Calm Labor"
+  },
+  "featureList": [
+    "Contraction duration and start-to-start frequency",
+    "5-1-1 pattern guidance",
+    "Last-hour summary",
+    "Local timing records"
+  ]
+}
+  </script>
+  <script src="assets/site.js" defer></script>
+  <script src="assets/timer.js" defer></script>
 </head>
 <body>
-  <header class="masthead wrap">
-    <a class="brand" href="index.html">Calm Labor</a>
-    <a href="privacy.html">Privacy policy</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><img src="app_icon.png" width="40" height="40" alt="">Calm Labor</a>
+      <nav class="site-nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Timer</a><a href="5-1-1-rule.html">5-1-1 rule</a><a href="braxton-hicks-vs-labor.html">Braxton Hicks</a><a href="hospital-bag-checklist.html">Hospital bag</a><a href="best-contraction-timer-apps.html">Compare apps</a></nav>
+    </div>
   </header>
-  <main class="wrap">
-    <section class="panel" aria-labelledby="app-name">
-      <h1 id="app-name">Calm Labor: Contraction Timer</h1>
-      <p class="lede">Time contractions with one tap and see their duration and frequency.</p>
-      <div class="topic">
-        <h2>Support</h2>
-        <p>Email <a class="contact" href="mailto:calmlabor.app@gmail.com">calmlabor.app@gmail.com</a> for help with the app.</p>
+  <main class="wrap" id="main">
+<div class="hero-grid">
+  <section class="hero-copy" aria-labelledby="home-heading">
+    <h1 id="home-heading">Free contraction timer, <span>one tap at a time.</span></h1>
+    <p class="lede">Calm Labor is a 100% free, unlimited contraction timer. See how long contractions last and how often they come, with gentle 5-1-1 guidance.</p>
+    <ul class="hero-facts">
+<li>No ads</li>
+<li>No account</li>
+<li>Private by design</li>
+<li>Works offline in the app</li>
+</ul>
+    <a class="button primary" href="#timer">Start timing ↓</a>
+  </section>
+  <section class="card timer-card" id="timer" aria-labelledby="timer-heading">
+    <div class="timer-card-header">
+<h2 id="timer-heading">Contraction timer</h2><span class="local-label">Saved on this device</span></div>
+    <noscript>
+<p class="notice">Enable JavaScript to use the contraction timer.</p></noscript>
+    <div class="timer-control">
+      <p class="timer-status" id="timer-status" aria-live="polite">Tap Start when a contraction begins</p>
+      <div class="timer-display" id="timer-display" role="timer" aria-label="Elapsed contraction time">0:00</div>
+      <button class="timer-button" type="button" id="timer-toggle" data-running="false" disabled>START</button>
+    </div>
+    <section class="statistics" aria-labelledby="hour-heading">
+      <h3 class="section-label" id="hour-heading">Last hour</h3>
+      <div class="stat-grid">
+        <div><span class="stat-value" id="avg-duration">—</span><span class="stat-label">Avg. duration</span></div>
+        <div><span class="stat-value" id="avg-frequency">—</span><span class="stat-label">Avg. frequency</span></div>
+        <div><span class="stat-value" id="hour-count">0</span><span class="stat-label">Contractions</span></div>
       </div>
     </section>
+    <section class="rule" id="rule-indicator" data-stage="idle" aria-labelledby="rule-heading">
+      <div class="rule-head">
+<h3 id="rule-heading">5-1-1 rule</h3><a href="5-1-1-rule.html">How it works</a></div>
+      <div class="rule-targets">
+        <div><strong>5 min</strong><span>Start to start</span></div>
+        <div><strong>1 min</strong><span>Duration</span></div>
+        <div><strong>1 hour</strong><span>Consistent pattern</span></div>
+      </div>
+      <div role="status" aria-live="polite">
+<h3 id="guidance-title">Keep timing</h3>
+<p id="guidance-body">Record contractions to see whether a regular pattern emerges. Follow your care team's own guidance.</p>
+</div>
+    </section>
+    <section class="session" aria-labelledby="session-heading">
+      <div class="session-top">
+<h3 id="session-heading">This session</h3><button class="text-button" type="button" id="timer-reset" disabled>Reset</button></div>
+      <div class="table-wrap">
+        <table class="timer-table">
+<thead>
+<tr>
+<th scope="col">Start time</th>
+<th scope="col">Duration</th>
+<th scope="col">Every</th>
+<th scope="col"><span class="sr-only">Actions</span></th>
+</tr>
+</thead>
+<tbody id="session-rows"></tbody>
+</table>
+      </div>
+      <p class="empty" id="session-empty">Your completed contractions will appear here.</p>
+      <p class="fine">Every = start to start. Contractions under 10 seconds are ignored for pattern guidance. All completed contractions are listed.</p>
+      <p class="notice" id="timer-storage-notice" role="status" hidden>Your browser could not load or save the timer history. You can still time contractions on this page.</p>
+    </section>
+    <div class="timer-warning">
+<aside class="notice" aria-label="When to seek help"><strong>Call your care team right away</strong> if your waters break, you have vaginal bleeding, your baby moves less than usual, or you suspect labor before 37 weeks. For heavy bleeding, severe continuous pain or a baby that seems to be arriving now, seek emergency help. <a href="https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/">NHS labor guidance</a> · <a href="https://www.ouh.nhs.uk/maternity/antenatal/emergency/">Emergency guidance</a>.</aside>
+</div>
+    <p class="medical">Calm Labor is an organizational tool. It cannot diagnose labor or replace your midwife’s or doctor’s advice. Contact your care team whenever you are worried. For an emergency, call your local emergency number.</p>
+  </section>
+  <section class="store-panel" aria-labelledby="store-heading">
+    <h2 id="store-heading">Take Calm Labor with you</h2>
+    <p>Save your timing sessions and get offline 5-1-1 alerts in the free app. Optional <strong>Calm Labor Pro</strong> unlocks full past-session details, pattern charts, the baby kick counter and PDF/text export for a one-time US $4.99 purchase. Local store prices may vary. No subscription.</p>
+    <div class="button-row"><a class="store-button" href="https://apps.apple.com/app/id6840034505">App Store</a><a class="store-button" href="https://play.google.com/store/apps/details?id=com.gouciapp.calmlabor">Google Play</a></div>
+    <p class="fine">Available on iPhone and Android. This online timer stores your session in your browser and can reopen offline after its first successful cached visit on supported browsers.</p>
+  </section>
+</div>
+<section class="home-guides" aria-labelledby="guides-heading">
+  <h2 id="guides-heading">A little preparation goes a long way</h2>
+  <div class="info-grid">
+    <a class="card link-card" href="5-1-1-rule.html">
+<h3>Understand the 5-1-1 rule</h3>
+<p>Learn how to measure contraction frequency and duration, and when to call your care team.</p><span>Read the guide →</span></a>
+    <a class="card link-card" href="braxton-hicks-vs-labor.html">
+<h3>Braxton Hicks vs. labor</h3>
+<p>Understand common differences between practice and progressing contractions.</p><span>Read the guide →</span></a>
+    <a class="card link-card" href="hospital-bag-checklist.html">
+<h3>Hospital bag checklist</h3>
+<p>Check off essentials for you, your partner and your baby, or print your list.</p><span>Open checklist →</span></a>
+  </div>
+  <p class="fine" style="margin-top:16px">Choosing an app? <a href="best-contraction-timer-apps.html">Compare six contraction timers and their pricing models.</a></p>
+</section>
+<section class="card article-cta" aria-labelledby="support-heading">
+<h2 id="support-heading">Support and privacy</h2>
+<p>Need help with Calm Labor? Email <a href="mailto:calmlabor.app@gmail.com">calmlabor.app@gmail.com</a>. Read our <a href="privacy.html">privacy policy</a>.</p>
+</section>
   </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>© 2026 Calm Labor · Private by design</div>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy policy</a>
+        <a href="mailto:calmlabor.app@gmail.com">Support</a>
+        <a href="https://apps.apple.com/app/id6840034505">iOS</a>
+        <a href="https://play.google.com/store/apps/details?id=com.gouciapp.calmlabor">Android</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
