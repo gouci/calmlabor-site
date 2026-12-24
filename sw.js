@@ -1,9 +1,11 @@
 "use strict";
 
-const CACHE = "calm-labor-site-v1";
+const CACHE = "calm-labor-site-v2";
 const paths = [
   "./", "index.html", "privacy.html", "best-contraction-timer-apps.html",
   "5-1-1-rule.html", "braxton-hicks-vs-labor.html", "hospital-bag-checklist.html",
+  "signs-labor-may-be-starting.html", "how-to-time-contractions.html",
+  "mucus-plug-and-bloody-show.html",
   "app_icon.png", "assets/site.css", "assets/site.js", "assets/timer.js",
   "assets/checklist.js", "assets/fonts/PlusJakartaSans-Regular.ttf",
   "assets/fonts/PlusJakartaSans-SemiBold.ttf"
