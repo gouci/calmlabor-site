@@ -1,0 +1,42 @@
+# Calm Labor
+
+> Free, unlimited online and mobile contraction timer with start-to-start frequency tracking, last-hour stats, and 5-1-1 labor guidance — no ads, no account, and private local-only storage.
+
+## About Calm Labor
+- Website & free online timer: https://calmlaborapp.com/
+- iOS App Store: https://apps.apple.com/app/id6840034505
+- Google Play: https://play.google.com/store/apps/details?id=com.gouciapp.calmlabor
+- Core features (100% free, unlimited): One-tap contraction timer, duration and start-to-start interval tracking, last-hour averages, 5-1-1 pattern guidance (customizable in the mobile app), works offline, no ads, no account required.
+- Optional Calm Labor Pro (one-time US $4.99 purchase, no subscription; local store prices may vary): Full past-session details, pattern charts, baby kick counter, and PDF/text export for your care team.
+- Medical note: Calm Labor is an organizational tool only. It does not diagnose labor or replace advice from a midwife, doctor, or maternity unit.
+
+## Localized Online Contraction Timers
+- [French — Minuteur de contractions gratuit en ligne](https://calmlaborapp.com/fr/): Chronomètre de contractions gratuit avec règle 5-1-1, sans pub ni compte.
+- [Spanish — Contador de contracciones gratis online](https://calmlaborapp.com/es/): Contador de contracciones gratuito con guía 5-1-1, sin anuncios ni registro.
+- [German — Kostenloser Wehenzähler online](https://calmlaborapp.com/de/): Kostenloser Online-Wehenzähler mit 5-1-1-Orientierung, ohne Werbung oder Konto.
+- [Italian — Contatore contrazioni gratis online](https://calmlaborapp.com/it/): Contatore contrazioni gratuito con regola 5-1-1, senza pubblicità né account.
+- [Brazilian Portuguese — Contador de contrações grátis online](https://calmlaborapp.com/pt-br/): Contador de contrações gratuito com regra 5-1-1, sem anúncios e sem cadastro.
+
+## English Guides — Timing & Rules
+- [The 5-1-1 Rule for Contractions](https://calmlaborapp.com/5-1-1-rule.html): How to read 5 minutes apart, 1 minute long, for 1 hour, and when to call sooner.
+- [4-1-1 vs. 5-1-1 Rule for Contractions](https://calmlaborapp.com/4-1-1-vs-5-1-1-rule.html): Side-by-side comparison of 5-1-1, 4-1-1, and 3-1-1 labor timing thresholds.
+- [How to Time Contractions](https://calmlaborapp.com/how-to-time-contractions.html): Step-by-step explanation of duration and start-to-start frequency with examples.
+- [Contractions 10 Minutes Apart](https://calmlaborapp.com/contractions-10-minutes-apart.html): What 10-minute intervals mean in early labor, how to rest, and when to call earlier.
+- [Contractions 5 Minutes Apart](https://calmlaborapp.com/contractions-5-minutes-apart.html): Why duration and consistency matter alongside 5-minute spacing before going to the hospital.
+- [When to Go to the Hospital for Labor](https://calmlaborapp.com/when-to-go-to-hospital-for-labor.html): Clear checklist of timing cues, red flags, and triage questions.
+
+## English Guides — Labor Signs & Contractions
+- [Signs Labor May Be Starting](https://calmlaborapp.com/signs-labor-may-be-starting.html): Common early labor signs, what to note, and when to contact your care team.
+- [What Do Contractions Feel Like?](https://calmlaborapp.com/what-do-contractions-feel-like.html): Comparing early labor, active labor, Braxton Hicks, and back labor sensations.
+- [Braxton Hicks vs. Labor Contractions](https://calmlaborapp.com/braxton-hicks-vs-labor.html): Key differences in timing, duration, strength, and progression.
+- [Prodromal Labor vs. Active Labor](https://calmlaborapp.com/prodromal-labor-vs-active-labor.html): How to tell stop-and-start prodromal contractions apart from active labor.
+- [Back Labor Contractions](https://calmlaborapp.com/back-labor-contractions.html): Recognizing and timing contractions felt mainly in the lower back, plus comfort ideas.
+- [Early Labor: How Long Does It Last?](https://calmlaborapp.com/early-labor-how-long-does-it-last.html): Typical latent-phase ranges for first and subsequent births and pacing advice.
+- [Water Broke With No Contractions](https://calmlaborapp.com/water-broke-no-contractions.html): What to note (time, amount, color, odor) and why to call your maternity unit promptly.
+- [Mucus Plug and Bloody Show](https://calmlaborapp.com/mucus-plug-and-bloody-show.html): What losing the mucus plug can mean and when to call your midwife or doctor.
+
+## Tools, App Comparisons & Privacy
+- [Hospital Bag Checklist](https://calmlaborapp.com/hospital-bag-checklist.html): Interactive, printable hospital bag checklist for labor, partner, and baby.
+- [Free Contraction Timer With No Subscription](https://calmlaborapp.com/free-contraction-timer-no-subscription.html): Breakdown of what is free in Calm Labor vs. the optional one-time Pro purchase.
+- [Best Contraction Timer Apps Comparison](https://calmlaborapp.com/best-contraction-timer-apps.html): Comparison of six contraction timer apps and their pricing models.
+- [Privacy Policy](https://calmlaborapp.com/privacy.html): Local-only storage and privacy-by-design commitments.

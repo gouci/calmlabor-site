@@ -112,6 +112,23 @@ function parseSession(raw) {
 function initTimer() {
   const timer = document.querySelector("#timer");
   if (!timer) return;
+  const custom = (typeof window !== "undefined" && window.CALM_LABOR_TIMER_I18N) || {};
+  const i18n = {
+    locale: custom.locale || document.documentElement.lang || undefined,
+    start: custom.start || "START",
+    stop: custom.stop || "STOP",
+    idleStatus: custom.idleStatus || "Tap Start when a contraction begins",
+    runningStatus: custom.runningStatus || "Contraction in progress",
+    deleteLabel: custom.deleteLabel || "Delete",
+    deleteAriaPrefix: custom.deleteAriaPrefix || "Delete contraction starting ",
+    resetConfirm: custom.resetConfirm || "Reset this timer? All contractions in this browser session will be deleted.",
+    guidance: {
+      idle: (custom.guidance && custom.guidance.idle) || ["Keep timing", "Record contractions to see whether a regular pattern emerges. Follow your care team's own guidance."],
+      ready: (custom.guidance && custom.guidance.ready) || ["Get ready", "Your contractions are becoming regular. Check your hospital bag and keep timing. Call your care team earlier if they advised you to."],
+      call: (custom.guidance && custom.guidance.call) || ["Time to call your care team", "Your recorded contractions match the 5-1-1 timing rule. Contact your maternity unit or care team for advice on when and where to go."]
+    }
+  };
+
   const button = timer.querySelector("#timer-toggle");
   const display = timer.querySelector("#timer-display");
   const status = timer.querySelector("#timer-status");
@@ -144,8 +161,8 @@ function initTimer() {
   function renderRecords() {
     rows.replaceChildren();
     const ordered = chronological(state.records);
-    const dateFormat = new Intl.DateTimeFormat(undefined, { month: "short", day: "numeric" });
-    const timeFormat = new Intl.DateTimeFormat(undefined, { hour: "numeric", minute: "2-digit", second: "2-digit" });
+    const dateFormat = new Intl.DateTimeFormat(i18n.locale, { month: "short", day: "numeric" });
+    const timeFormat = new Intl.DateTimeFormat(i18n.locale, { hour: "numeric", minute: "2-digit", second: "2-digit" });
     for (let index = ordered.length - 1; index >= 0; index--) {
       const record = ordered[index];
       const row = document.createElement("tr");
@@ -165,8 +182,8 @@ function initTimer() {
       const remove = document.createElement("button");
       remove.type = "button";
       remove.className = "text-button";
-      remove.textContent = "Delete";
-      remove.setAttribute("aria-label", "Delete contraction starting " + time.textContent);
+      remove.textContent = i18n.deleteLabel;
+      remove.setAttribute("aria-label", i18n.deleteAriaPrefix + time.textContent);
       remove.addEventListener("click", () => {
         state.records = state.records.filter(item => item.id !== record.id);
         save();
@@ -179,12 +196,6 @@ function initTimer() {
     empty.hidden = ordered.length > 0;
   }
 
-  const guidanceCopy = {
-    idle: ["Keep timing", "Record contractions to see whether a regular pattern emerges. Follow your care team's own guidance."],
-    ready: ["Get ready", "Your contractions are becoming regular. Check your hospital bag and keep timing. Call your care team earlier if they advised you to."],
-    call: ["Time to call your care team", "Your recorded contractions match the 5-1-1 timing rule. Contact your maternity unit or care team for advice on when and where to go."]
-  };
-
   function setText(element, value) {
     if (element.textContent !== value) element.textContent = value;
   }
@@ -193,9 +204,9 @@ function initTimer() {
     const now = Date.now();
     const active = state.running !== null;
     setText(display, formatDuration(active ? Math.max(now - state.running, 0) : 0));
-    setText(button, active ? "STOP" : "START");
+    setText(button, active ? i18n.stop : i18n.start);
     button.dataset.running = String(active);
-    setText(status, active ? "Contraction in progress" : "Tap Start when a contraction begins");
+    setText(status, active ? i18n.runningStatus : i18n.idleStatus);
     reset.disabled = !active && !state.records.length;
     const stats = lastHourStats(state.records, now);
     setText(timer.querySelector("#hour-count"), String(stats.count));
@@ -204,7 +215,7 @@ function initTimer() {
     const stage = guidanceStage(state.records, now) || "idle";
     if (rule.dataset.stage !== stage) {
       rule.dataset.stage = stage;
-      const [title, body] = guidanceCopy[stage];
+      const [title, body] = i18n.guidance[stage];
       guidanceTitle.textContent = title;
       guidanceBody.textContent = body;
     }
@@ -227,7 +238,7 @@ function initTimer() {
     update();
   });
   reset.addEventListener("click", () => {
-    if (!window.confirm("Reset this timer? All contractions in this browser session will be deleted.")) return;
+    if (!window.confirm(i18n.resetConfirm)) return;
     state = { records: [], running: null };
     save();
     renderRecords();
