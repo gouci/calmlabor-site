@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://calmlaborapp.com/</loc></url>
   <url><loc>https://calmlaborapp.com/fr/</loc></url>
   <url><loc>https://calmlaborapp.com/es/</loc></url>
@@ -7,7 +7,13 @@
   <url><loc>https://calmlaborapp.com/it/</loc></url>
   <url><loc>https://calmlaborapp.com/pt-br/</loc></url>
   <url><loc>https://calmlaborapp.com/best-contraction-timer-apps.html</loc></url>
-  <url><loc>https://calmlaborapp.com/5-1-1-rule.html</loc></url>
+  <url>
+    <loc>https://calmlaborapp.com/5-1-1-rule.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calmlaborapp.com/5-1-1-rule.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://calmlaborapp.com/fr/regle-5-1-1-contractions.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calmlaborapp.com/es/regla-5-1-1-contracciones.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calmlaborapp.com/5-1-1-rule.html"/>
+  </url>
   <url><loc>https://calmlaborapp.com/4-1-1-vs-5-1-1-rule.html</loc></url>
   <url><loc>https://calmlaborapp.com/braxton-hicks-vs-labor.html</loc></url>
   <url><loc>https://calmlaborapp.com/hospital-bag-checklist.html</loc></url>
@@ -23,5 +29,22 @@
   <url><loc>https://calmlaborapp.com/what-do-contractions-feel-like.html</loc></url>
   <url><loc>https://calmlaborapp.com/when-to-go-to-hospital-for-labor.html</loc></url>
   <url><loc>https://calmlaborapp.com/free-contraction-timer-no-subscription.html</loc></url>
+  <url><loc>https://calmlaborapp.com/contractions-3-minutes-apart.html</loc></url>
+  <url><loc>https://calmlaborapp.com/how-long-do-contractions-last.html</loc></url>
+  <url><loc>https://calmlaborapp.com/irregular-contractions-early-labor.html</loc></url>
+  <url>
+    <loc>https://calmlaborapp.com/fr/regle-5-1-1-contractions.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calmlaborapp.com/5-1-1-rule.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://calmlaborapp.com/fr/regle-5-1-1-contractions.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calmlaborapp.com/es/regla-5-1-1-contracciones.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calmlaborapp.com/5-1-1-rule.html"/>
+  </url>
+  <url>
+    <loc>https://calmlaborapp.com/es/regla-5-1-1-contracciones.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calmlaborapp.com/5-1-1-rule.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://calmlaborapp.com/fr/regle-5-1-1-contractions.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://calmlaborapp.com/es/regla-5-1-1-contracciones.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calmlaborapp.com/5-1-1-rule.html"/>
+  </url>
   <url><loc>https://calmlaborapp.com/privacy.html</loc></url>
 </urlset>

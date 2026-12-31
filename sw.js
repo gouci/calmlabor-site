@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE = "calm-labor-site-v3";
+const CACHE = "calm-labor-site-v4";
 const paths = [
   "/",
   "/index.html",
@@ -32,6 +32,11 @@ const paths = [
   "/what-do-contractions-feel-like.html",
   "/when-to-go-to-hospital-for-labor.html",
   "/free-contraction-timer-no-subscription.html",
+  "/contractions-3-minutes-apart.html",
+  "/how-long-do-contractions-last.html",
+  "/irregular-contractions-early-labor.html",
+  "/fr/regle-5-1-1-contractions.html",
+  "/es/regla-5-1-1-contracciones.html",
   "/app_icon.png",
   "/assets/site.css",
   "/assets/site.js",

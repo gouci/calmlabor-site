@@ -23,6 +23,8 @@
 - [How to Time Contractions](https://calmlaborapp.com/how-to-time-contractions.html): Step-by-step explanation of duration and start-to-start frequency with examples.
 - [Contractions 10 Minutes Apart](https://calmlaborapp.com/contractions-10-minutes-apart.html): What 10-minute intervals mean in early labor, how to rest, and when to call earlier.
 - [Contractions 5 Minutes Apart](https://calmlaborapp.com/contractions-5-minutes-apart.html): Why duration and consistency matter alongside 5-minute spacing before going to the hospital.
+- [Contractions 3 minutes apart: should you go to the hospital?](https://calmlaborapp.com/contractions-3-minutes-apart.html): Contractions every 3 minutes? Learn what this timing can mean, how much rest you get between contractions, and why to call your maternity unit now.
+- [How long do contractions last?](https://calmlaborapp.com/how-long-do-contractions-last.html): How many seconds does a contraction last? Compare typical durations in early and active labor, see how to measure them, and learn when to call your care team.
 - [When to Go to the Hospital for Labor](https://calmlaborapp.com/when-to-go-to-hospital-for-labor.html): Clear checklist of timing cues, red flags, and triage questions.
 
 ## English Guides — Labor Signs & Contractions
@@ -34,6 +36,11 @@
 - [Early Labor: How Long Does It Last?](https://calmlaborapp.com/early-labor-how-long-does-it-last.html): Typical latent-phase ranges for first and subsequent births and pacing advice.
 - [Water Broke With No Contractions](https://calmlaborapp.com/water-broke-no-contractions.html): What to note (time, amount, color, odor) and why to call your maternity unit promptly.
 - [Mucus Plug and Bloody Show](https://calmlaborapp.com/mucus-plug-and-bloody-show.html): What losing the mucus plug can mean and when to call your midwife or doctor.
+- [Irregular contractions in early labor: is this normal?](https://calmlaborapp.com/irregular-contractions-early-labor.html): Contractions with no regular pattern? Learn why early labor can be irregular, how to keep useful notes, and which changes mean you should call your maternity unit.
+
+## Localized Guides
+- [French — La règle 5-1-1 des contractions](https://calmlaborapp.com/fr/regle-5-1-1-contractions.html): signification de la règle 5-1-1, exemple de calcul et situations où appeler la maternité sans attendre.
+- [Spanish — Regla 5-1-1 de las contracciones](https://calmlaborapp.com/es/regla-5-1-1-contracciones.html): significado de la regla 5-1-1, ejemplo de medición y señales para llamar antes al hospital.
 
 ## Tools, App Comparisons & Privacy
 - [Hospital Bag Checklist](https://calmlaborapp.com/hospital-bag-checklist.html): Interactive, printable hospital bag checklist for labor, partner, and baby.
